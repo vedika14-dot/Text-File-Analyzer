@@ -1,0 +1,5 @@
+
+Python is easy. Python is powerful.
+Contact: info@example.com
+For support, write to help@example.com.
+Python makes programming interesting.
